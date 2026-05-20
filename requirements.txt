@@ -1,6 +1,6 @@
 streamlit
-scikit-learn
-numpy
 pandas
-pickle-mixin
+numpy
 matplotlib
+seaborn
+scikit-learn
